@@ -1,0 +1,25 @@
+POST http://localhost:8080/student
+Content-Type: application/json
+
+{
+    "name" : "kakarot",
+    "email" : "kakarot@example.com",
+    "course" : "Java"
+   
+
+}
+
+###
+PUT http://localhost:8080/student/1
+Content-Type: application/json
+
+{
+    "name" : "kakarot",
+    "email" : "kakarot@example.com",
+    "course" : "Spring Boot"
+   
+
+}
+
+###
+DELETE http://localhost:8080/student/1

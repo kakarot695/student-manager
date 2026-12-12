@@ -1,0 +1,10 @@
+POST http://localhost:8080/student
+Content-Type: application/json
+
+{
+    "name" : "kakarot",
+    "email" : "kakarot@example.com",
+    "course" : "Java"
+   
+
+}
