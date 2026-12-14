@@ -25,7 +25,7 @@ public class StudentService {
 
     public Student getStudentById(Long id) {
         return studentRepository.findById(id)
-        .orElseThrow(()-> new RuntimeException("Student not found"));
+                        .orElseThrow(() -> new StudentNotFoundException(id));
     }
 
     public Student updateStudent(Long id, Student updated) {

@@ -23,3 +23,16 @@ Content-Type: application/json
 
 ###
 DELETE http://localhost:8080/student/1
+
+###
+POST http://localhost:8080/student
+Content-Type: application/json
+
+{
+  "name": "",
+  "email": "abc",
+  "course": "Java"
+}
+
+###
+GET http://localhost:8080/student/99
