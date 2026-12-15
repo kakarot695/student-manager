@@ -11,6 +11,8 @@ import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PathVariable;
 import org.springframework.web.bind.annotation.PutMapping;
 import jakarta.validation.Valid;
+import org.springframework.web.bind.annotation.RequestParam;
+
 
 
 
@@ -32,11 +34,6 @@ public class StudentController {
         return studentService.addStudent(student);
     }
 
-    @GetMapping
-    public List<Student> getAllStudents() {
-        return studentService.getAllStudents();
-    }
-
     @GetMapping("/{id}")
     public Student getStudentById(@PathVariable Long id) {
         return studentService.getStudentById(id);
@@ -51,6 +48,14 @@ public class StudentController {
     @DeleteMapping("/{id}") 
     public  void deleteStudent(@PathVariable Long id) {
         studentService.deleteStudent(id);
+    }
+    
+    @GetMapping
+    public List<Student> getStudents(@RequestParam(required = false) String course) {
+        if(course != null){
+            return studentService.searchByCourse(course);
+        }
+        return studentService.getAllStudents();
     }
     
     

@@ -41,4 +41,8 @@ public class StudentService {
         studentRepository.delete(existing);
     }
 
+    public List<Student> searchByCourse(String course){
+        return studentRepository.findByCourse(course);
+    }
+
 }
