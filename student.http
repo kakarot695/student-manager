@@ -35,4 +35,4 @@ Content-Type: application/json
 }
 
 ###
-GET http://localhost:8080/student/99
+GET http://localhost:8080/student
